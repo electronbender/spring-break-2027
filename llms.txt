@@ -1,6 +1,6 @@
 # Springbreak.com: Spring Break 2027
 
-> The Springbreak.com guide to college spring break 2027: 21 destinations ranked by Spring Break 2026 popularity, 2027 dates and festivals (Ultra Miami Mar 26–28, 2027), tour packages from StudentCity, STS Travel and Inertia Tours, and planning guides. Facts are current as of November 11, 2026; 2027 items not yet announced are marked TBA.
+> The Springbreak.com guide to college spring break 2027: 21 destinations ranked by Spring Break 2026 popularity, 2027 dates and festivals (Ultra Miami Mar 26–28, 2027), tour packages from StudentCity, STS Travel and Inertia Tours, and planning guides. Facts are current as of December 2, 2026; 2027 items not yet announced are marked TBA.
 
 Each page has a Markdown version at the same path with a .md extension. The full site in one file: https://springbreak.com/llms-full.txt
 

@@ -3,15 +3,16 @@
 > Destinations, parties, concerts and tour packages for Spring Break 2027, with 2026 popularity ratings and 2027 announcements from the major college tour companies and festivals.
 
 URL: https://springbreak.com/
-Updated: 2026-11-11
+Updated: 2026-12-02
 
 ## Key 2027 dates
 
 - [College spring break 2027 dates](https://springbreak.com/when-is-my-spring-break.html): 2027-02-20 to 2027-04-06. Look up your school's week: 777 U.S. colleges plus universities in the UK, Europe and Australia. The busiest weeks start Mar 8 and Mar 15.
 - Peak spring break window: 2027-03-06 to 2027-03-28. Easter is early in 2027 (Mar 28), so most college breaks fall between Mar 6 and Mar 28. (source: https://www.floridarambler.com/beaches/2026-spring-break-florida/)
-- Miami Music Week: 2027-03-22 to 2027-03-28. A week of club and pool-party showcases across Miami and Miami Beach. Schedules not yet posted. (source: https://www.miamiandbeaches.com/events/miami-music-week-guide)
-- Winter Music Conference: 2027-03-24 to 2027-03-26. Kimpton EPIC Hotel, Miami. (source: https://www.edmtunes.com/2026/06/winter-music-conference-announce-2027-dates/amp/)
-- Ultra Music Festival (27th edition): 2027-03-26 to 2027-03-28. Bayfront Park, Miami. Phase 1 lineup announced; tickets on sale. (source: https://ultramusicfestival.com/tickets/miami/)
+- Calle Ocho Music Festival: 2027-03-14. Miami's biggest street party, on Calle Ocho in Little Havana (SW 12th–27th Ave), closing out Carnaval Miami. Lineup not yet announced. (source: https://www.miamiandbeaches.com/event/calle-ocho-music-festival/103)
+- Miami Music Week: 2027-03-22 to 2027-03-28. A week of club and pool-party showcases across Miami and Miami Beach. Club and pool-party schedules usually post in January and February. (source: https://www.miamiandbeaches.com/events/miami-music-week-guide)
+- Winter Music Conference: 2027-03-24 to 2027-03-26. 37th edition at the Kimpton EPIC Hotel. New for 2027: a Pete Tong DJ Academy partnership, genre-focused A&R sessions, the first official WMC After Hours party (Thursday), and a DJ mix contest opening in January whose winners play the WMC pool party and Ultra. (source: https://www.edmtunes.com/2026/06/winter-music-conference-announce-2027-dates/amp/)
+- Ultra Music Festival (27th edition): 2027-03-26 to 2027-03-28. Bayfront Park, Miami. Phase 1: Calvin Harris, Martin Garrix, Dom Dolla, Armin van Buuren, Steve Aoki, Afrojack (debut live set), Marshmello b2b Subtronics and more. Tickets on sale; Phase 2 not yet announced. (source: https://ultramusicfestival.com/tickets/miami/)
 - Easter Sunday: 2027-03-28. Late-season breaks often key off Easter week.
 
 ## Destinations ranked by Spring Break 2026 popularity
@@ -29,8 +30,8 @@ Score = (visitation + search/social buzz + spring-break crowd) / 15 × 100, each
 | 7 | [Las Vegas](https://springbreak.com/destinations/vegas.html) | USA | 73 | partly announced |
 | 8 | [Lake Havasu](https://springbreak.com/destinations/havasu.html) | USA | 70 | TBA |
 | 9 | [Panama City Beach](https://springbreak.com/destinations/pcb.html) | USA | 63 | partly announced |
-| 10 | [Ft. Lauderdale](https://springbreak.com/destinations/ftl.html) | USA | 63 | TBA |
-| 11 | [Puerto Vallarta](https://springbreak.com/destinations/pv.html) | Mexico | 63 | TBA |
+| 10 | [Ft. Lauderdale](https://springbreak.com/destinations/ftl.html) | USA | 63 | partly announced |
+| 11 | [Puerto Vallarta](https://springbreak.com/destinations/pv.html) | Mexico | 63 | partly announced |
 | 12 | [Riviera Maya](https://springbreak.com/destinations/rivmaya.html) | Mexico | 63 | confirmed for 2027 |
 | 13 | [Montego Bay](https://springbreak.com/destinations/montego.html) | Caribbean | 60 | confirmed for 2027 |
 | 14 | [Daytona Beach](https://springbreak.com/destinations/daytona.html) | USA | 57 | TBA |
@@ -67,6 +68,7 @@ Destinations: Cancun, Cabo San Lucas, Punta Cana, Nassau, Montego Bay, Riviera M
 - New for 2027: Guanacaste, Costa Rica, a trip built around adventure plus beach parties.
 - Nassau trips start in early March 2027, based at Breezes Resort & Spa Bahamas.
 - Punta Cana resorts it names: Riu Republica, Barceló Bávaro Palace and Occidental Caribe.
+- Booking is open for 2027: Nassau departures run from Mar 1 through mid-March in 4-, 5- and 7-night options.
 - Optional VIP Party Package. The 2026 Nassau schedule had Aura, Bond, Club Waterloo and a party cruise; 2027 venues are TBA.
 
 Still to be announced: VIP event venues for 2027 not yet published.
@@ -75,14 +77,15 @@ Still to be announced: VIP event venues for 2027 not yet published.
 
 Website: https://www.inertiatours.com/
 Phone: 800-821-2176
-Destinations: South Padre Island, Cancun, Cabo San Lucas
+Destinations: South Padre Island, Cancun, Cabo San Lucas, Panama City Beach, Ft. Lauderdale, Puerto Vallarta
 
-- Specializes in South Padre Island, where it is based.
-- Has a Spring Break 2027 page live, offering three levels of all-inclusive Cancun resorts (budget, party, upscale).
-- Cabo hotels it lists: Corazón Cabo and RIU Santa Fe. Cabo pricing is from 2025: $899–$1,299 per person, flights extra.
-- Says most Bahamas hotels are not student-friendly.
+- Specializes in South Padre Island, where it is based. Says Steve Aoki and Shoreline Mafia are already booked at Clayton's for 2027.
+- Cancun 2027: all-inclusive Oasis resorts from $629–$799 per student; VIP Party Package add-on $259 (3 nights) or $299 (4 nights) with a booze cruise.
+- Panama City Beach 2027: Laketown Wharf condos with party card and meals, $499–$599 per student.
+- Ft. Lauderdale 2027: Bahia Mar or B Ocean beachfront hotels with party card and meals, $499–$749 for 4–5 nights.
+- Cabo: Corazón Cabo and RIU Santa Fe, $899–$1,299 per person all-inclusive, flights extra.
 
-Still to be announced: No 2027 prices or dates published yet.
+Still to be announced: Puerto Vallarta pricing is on request.
 
 ### BahamaSun
 
@@ -125,11 +128,11 @@ Based on our Spring Break 2026 popularity rating, the top destinations are Cancu
 
 ### When is Ultra Music Festival 2027?
 
-Ultra Music Festival Miami runs March 26–28, 2027 at Bayfront Park, closing out Miami Music Week (March 22–28). Calvin Harris leads the Phase 1 lineup.
+Ultra Music Festival Miami runs March 26–28, 2027 at Bayfront Park, closing out Miami Music Week (March 22–28). Phase 1 is led by Calvin Harris, Martin Garrix, Dom Dolla, Armin van Buuren and Steve Aoki.
 
 ### Which tour companies offer Spring Break 2027 trips?
 
-STS Travel (Cancun, Cabo, Punta Cana, Nassau, Montego Bay, Riviera Maya, Las Vegas and new Guanacaste, Costa Rica), StudentCity (Cancun, Punta Cana, Cabo, Nassau) and Inertia Tours (South Padre Island, Cancun, Cabo).
+STS Travel (Cancun, Cabo, Punta Cana, Nassau, Montego Bay, Riviera Maya, Las Vegas and new Guanacaste, Costa Rica), StudentCity (Cancun, Punta Cana, Cabo, Nassau) and Inertia Tours (South Padre Island, Cancun, Cabo, Panama City Beach, Fort Lauderdale and Puerto Vallarta, with 2027 prices from $499 per student).
 
 ### What's new for Spring Break 2027?
 
@@ -153,9 +156,20 @@ STS Travel added Guanacaste, Costa Rica as an adventure-focused destination, and
 - Riviera Maya News: Quintana Roo Easter tourism records: https://www.rivieramayanews.mx/quintana-roos-easter-holiday-season-deemed-successful/
 - Caribbean360: Caribbean tourism season 2026: https://caribbean360.com/strong-looking-tourism-season-for-caribbean-but-few-dollars-are-retained
 - Ultra Music Festival: 2027 tickets: https://ultramusicfestival.com/tickets/miami/
+- Pollstar: Ultra 2027 initial lineup: https://news.pollstar.com/2026/10/15/ultra-music-festival-unveils-initial-2027-lineup/
 - Beatportal: Ultra Miami 2027 Phase One: https://www.beatportal.com/articles/1678845-ultra-miami-unveils-2027-phase-one-lineup-calvin-harris-dom-dolla-indira-paganotto-more
 - Miami & Beaches: Miami Music Week: https://www.miamiandbeaches.com/events/miami-music-week-guide
 - EDMTunes: WMC 2027 dates: https://www.edmtunes.com/2026/06/winter-music-conference-announce-2027-dates/amp/
+- Magnetic Magazine: WMC 2027 first programming: https://magneticmag.com/2026/11/winter-music-conference-2027-what-we-know-so-far/
+- Miami & Beaches: Calle Ocho Music Festival 2027: https://www.miamiandbeaches.com/event/calle-ocho-music-festival/103
+- Inertia Tours: South Padre Spring Break 2027: https://www.inertiatours.com/inertia-tours-spring-break-2027/
+- Clayton's Spring Break Beach Stage 2027: https://southpadrespringbreak.com/spring-break-beach-stage/
+- Inertia Tours: Panama City Beach: https://www.inertiatours.com/panama-city-spring-break-2/
+- Inertia Tours: Fort Lauderdale: https://www.inertiatours.com/fort-lauderdale-spring-break/
+- Inertia Tours: Cancun: https://www.inertiatours.com/cancun/
+- Inertia Tours: Cabo San Lucas: https://www.inertiatours.com/cabo-san-lucas-spring-break/
+- Inertia Tours: Puerto Vallarta: https://www.inertiatours.com/puerto-vallarta/
+- STS Travel: Nassau Spring Break 2027: https://www.ststravel.com/spring-break/bahamas/nassau
 - TicketNews: Gulf Coast Jam 2027 lineup: https://www.ticketnews.com/2026/10/gulf-coast-jam-reveals-full-2027-lineup-led-by-luke-bryan-jason-aldean-and-zach-top
 - TravelPulse: Top destinations for Spring Break 2027 (STS): https://www.travelpulse.com/news/destinations/caribbean-dominates-top-destinations-for-spring-break-2027
 - Inertia Tours: Spring Break 2027: https://www.inertiatours.com/cancun-spring-break-resorts

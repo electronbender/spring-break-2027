@@ -4,8 +4,8 @@
 
 URL: https://springbreak.com/destinations/ftl.html
 Location: Florida, USA
-Updated: 2026-11-11
-2027 status: TBA
+Updated: 2026-12-02
+2027 status: partly announced
 
 ## Key facts
 
@@ -22,9 +22,12 @@ Score: 63/100 (rank #10 of 21; visitation 4/5, search & social buzz 3/5, spring-
 
 ## 2027 events and packages
 
-- City events and rules: TBA [TBA]
+- Inertia Tours packages: Bahia Mar or B Ocean hotels, party card and meals: $499–$749 · 4–5 nights [confirmed for 2027] (source: https://www.inertiatours.com/fort-lauderdale-spring-break/)
+- City events and rules: Usually announced in February [TBA]
 
-Note: The 2026 season brought more police on the beach and downtown, plus curfews for under-18s.
+Tour operators: Inertia Tours
+
+Note: The 2026 season brought more police on the beach and downtown, plus curfews for under-18s. Coolers, tents and scooters were banned on the beach.
 
 ## Where to go
 
@@ -58,9 +61,13 @@ Fly into FLL.
 
 The drinking age is 21 (clubs often 18+).
 
+### Which tour companies offer Spring Break 2027 trips to Ft. Lauderdale?
+
+Inertia Tours offers trips to Ft. Lauderdale. Compare out-the-door prices, party packages and refund policies before booking.
+
 ### What's happening in Ft. Lauderdale for Spring Break 2027?
 
-No 2027 spring break events have been announced for Ft. Lauderdale yet. Lineups are usually announced in December and January.
+Inertia Tours packages: Bahia Mar or B Ocean hotels, party card and meals ($499–$749 · 4–5 nights).
 
 ### When is spring break 2027?
 

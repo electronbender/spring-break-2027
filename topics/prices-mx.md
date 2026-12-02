@@ -3,11 +3,12 @@
 > Mexico and the Caribbean cost more upfront, but all-inclusive pricing makes the total predictable: one price covers room, meals and drinks.
 
 URL: https://springbreak.com/topics/prices-mx.html
-Updated: 2026-11-11
+Updated: 2026-12-02
 
 ## Key facts
 
-- Cabo (Inertia, 2025): $899–$1,299 per person, flights extra
+- Cancun (Inertia): $629–$799 per student, all-inclusive
+- Cabo (Inertia): $899–$1,299 per person, flights extra
 - Punta Cana (7 nights): From $2,791 per person, Mar 21–28
 - Top 2027 picks: Cancun, Cabo, Punta Cana, Nassau
 
@@ -20,7 +21,8 @@ Updated: 2026-11-11
 
 ## Known 2027 data points
 
-- Inertia Tours' Cabo trips ran $899–$1,299 per person all-inclusive without flights in 2025. 2027 prices are TBA.
+- Inertia Tours lists Cancun all-inclusive Oasis resorts at $629–$799 per student, plus a $259–$299 VIP Party Package with a booze cruise.
+- Inertia Tours lists Cabo at $899–$1,299 per person all-inclusive, flights extra.
 - Fox World Travel lists a 7-night all-inclusive Punta Cana trip for Mar 21–28, 2027 starting at $2,791 per person.
 - STS Travel names Cancun, Cabo, Punta Cana and Nassau its top destinations for 2027.
 

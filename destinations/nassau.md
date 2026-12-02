@@ -4,7 +4,7 @@
 
 URL: https://springbreak.com/destinations/nassau.html
 Location: Bahamas, Caribbean
-Updated: 2026-11-11
+Updated: 2026-12-02
 2027 status: confirmed for 2027
 
 ## Key facts
@@ -23,7 +23,7 @@ Score: 83/100 (rank #3 of 21; visitation 5/5, search & social buzz 3.5/5, spring
 
 ## 2027 events and packages
 
-- STS Travel Nassau trips (start early March): Mar 2027 [confirmed for 2027] (source: https://www.travelpulse.com/news/destinations/caribbean-dominates-top-destinations-for-spring-break-2027)
+- STS Travel Nassau trips, 4–7 nights: Departures Mar 1 to mid-March 2027 [confirmed for 2027] (source: https://www.ststravel.com/spring-break/bahamas/nassau)
 - STS VIP Party Package events: Venues TBA [TBA]
 
 Tour operators: STS Travel, StudentCity
@@ -75,7 +75,7 @@ STS Travel, StudentCity offer trips to Nassau / Bahamas. Compare out-the-door pr
 
 ### What's happening in Nassau / Bahamas for Spring Break 2027?
 
-STS Travel Nassau trips (start early March) (Mar 2027).
+STS Travel Nassau trips, 4–7 nights (Departures Mar 1 to mid-March 2027).
 
 ### When is spring break 2027?
 

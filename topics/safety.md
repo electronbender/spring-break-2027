@@ -3,7 +3,7 @@
 > Spring break 2026 showed both sides: Miami Beach was calmer than in years, while Daytona Beach logged 75 arrests in one weekend. Know the local rules before you go.
 
 URL: https://springbreak.com/topics/safety.html
-Updated: 2026-11-11
+Updated: 2026-12-02
 
 ## Key facts
 

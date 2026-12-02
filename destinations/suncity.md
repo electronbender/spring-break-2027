@@ -4,7 +4,7 @@
 
 URL: https://springbreak.com/destinations/suncity.html
 Location: South Africa, International
-Updated: 2026-11-11
+Updated: 2026-12-02
 2027 status: TBA
 
 ## Key facts

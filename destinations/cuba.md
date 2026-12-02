@@ -4,7 +4,7 @@
 
 URL: https://springbreak.com/destinations/cuba.html
 Location: Cuba, Caribbean
-Updated: 2026-11-11
+Updated: 2026-12-02
 2027 status: TBA
 
 ## Key facts

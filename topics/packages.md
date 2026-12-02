@@ -3,7 +3,7 @@
 > A spring break package bundles your room, transfers and often a party schedule. Knowing what's included is the difference between a deal and a surprise bill.
 
 URL: https://springbreak.com/topics/packages.html
-Updated: 2026-11-11
+Updated: 2026-12-02
 
 ## Key facts
 

@@ -36,7 +36,8 @@ window.SB_DEST = {
         "Staying in downtown Miami or Brickell puts you close to Ultra at Bayfront Park."] },
       { h: "Music and nightlife", list: [
         "Miami Music Week (Mar 22–28) fills clubs and hotel pool decks with DJ showcases.",
-        "Ultra Music Festival (Mar 26–28, Bayfront Park) closes out the week. Calvin Harris headlines the 2027 Phase 1 lineup.",
+        "Ultra Music Festival (Mar 26–28, Bayfront Park) closes out the week. Phase 1 includes Calvin Harris, Martin Garrix, Dom Dolla, Steve Aoki and an Afrojack live debut.",
+        "Calle Ocho Music Festival takes over Little Havana on Sunday, Mar 14.",
         "Ocean Drive and Washington Avenue are the classic South Beach strips. Most clubs are 21+."] },
       { h: "Days on the beach", list: [
         "South Beach's lifeguard towers and Lummus Park are the iconic stretch.",

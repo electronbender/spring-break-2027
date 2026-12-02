@@ -3,7 +3,7 @@
 > Easter falls on March 28 in 2027, so the season is compressed: most college breaks land between March 6 and March 28.
 
 URL: https://springbreak.com/topics/dates.html
-Updated: 2026-11-11
+Updated: 2026-12-02
 
 ## Key facts
 

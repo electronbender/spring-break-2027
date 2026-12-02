@@ -4,7 +4,7 @@
 
 URL: https://springbreak.com/destinations/rivmaya.html
 Location: Quintana Roo, Mexico
-Updated: 2026-11-11
+Updated: 2026-12-02
 2027 status: confirmed for 2027
 
 ## Key facts

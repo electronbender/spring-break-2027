@@ -3,7 +3,7 @@
 > Family spring break peaks around the same weeks as college break. These spots skip the party scene.
 
 URL: https://springbreak.com/topics/family.html
-Updated: 2026-11-11
+Updated: 2026-12-02
 
 ## Key facts
 

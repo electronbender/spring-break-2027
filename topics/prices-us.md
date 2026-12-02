@@ -3,7 +3,7 @@
 > Driving to a U.S. beach is still the cheapest spring break. What you pay depends on when you go and how many people share a room.
 
 URL: https://springbreak.com/topics/prices-us.html
-Updated: 2026-11-11
+Updated: 2026-12-02
 
 ## Key facts
 

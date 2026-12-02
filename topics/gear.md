@@ -3,7 +3,7 @@
 > Pack light, pack smart. Most spring break trips need one carry-on and a beach bag.
 
 URL: https://springbreak.com/topics/gear.html
-Updated: 2026-11-11
+Updated: 2026-12-02
 
 ## Key facts
 

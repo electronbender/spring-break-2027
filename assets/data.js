@@ -5,15 +5,16 @@
 // status: "confirmed" = announced for 2027 · "partial" = some 2027 info · "tba" = nothing announced yet
 
 window.SB = {
-  asOf: "November 11, 2026",
-  asOfISO: "2026-11-11",
+  asOf: "December 2, 2026",
+  asOfISO: "2026-12-02",
 
   keyDates: [
     { date: "2027-02-20", end: "2027-04-06", label: "College spring break 2027 dates", note: "Look up your school's week: 777 U.S. colleges plus universities in the UK, Europe and Australia. The busiest weeks start Mar 8 and Mar 15.", href: "when-is-my-spring-break.html", cta: "When is my spring break?" },
     { date: "2027-03-06", end: "2027-03-28", label: "Peak spring break window", note: "Easter is early in 2027 (Mar 28), so most college breaks fall between Mar 6 and Mar 28.", src: "floridarambler" },
-    { date: "2027-03-22", end: "2027-03-28", label: "Miami Music Week", note: "A week of club and pool-party showcases across Miami and Miami Beach. Schedules not yet posted.", src: "mmw" },
-    { date: "2027-03-24", end: "2027-03-26", label: "Winter Music Conference", note: "Kimpton EPIC Hotel, Miami.", src: "wmc" },
-    { date: "2027-03-26", end: "2027-03-28", label: "Ultra Music Festival (27th edition)", note: "Bayfront Park, Miami. Phase 1 lineup announced; tickets on sale.", src: "ultra" },
+    { date: "2027-03-14", label: "Calle Ocho Music Festival", note: "Miami's biggest street party, on Calle Ocho in Little Havana (SW 12th–27th Ave), closing out Carnaval Miami. Lineup not yet announced.", src: "calleocho" },
+    { date: "2027-03-22", end: "2027-03-28", label: "Miami Music Week", note: "A week of club and pool-party showcases across Miami and Miami Beach. Club and pool-party schedules usually post in January and February.", src: "mmw" },
+    { date: "2027-03-24", end: "2027-03-26", label: "Winter Music Conference", note: "37th edition at the Kimpton EPIC Hotel. New for 2027: a Pete Tong DJ Academy partnership, genre-focused A&R sessions, the first official WMC After Hours party (Thursday), and a DJ mix contest opening in January whose winners play the WMC pool party and Ultra.", src: "wmc" },
+    { date: "2027-03-26", end: "2027-03-28", label: "Ultra Music Festival (27th edition)", note: "Bayfront Park, Miami. Phase 1: Calvin Harris, Martin Garrix, Dom Dolla, Armin van Buuren, Steve Aoki, Afrojack (debut live set), Marshmello b2b Subtronics and more. Tickets on sale; Phase 2 not yet announced.", src: "ultra" },
     { date: "2027-03-28", label: "Easter Sunday", note: "Late-season breaks often key off Easter week." }
   ],
 
@@ -39,6 +40,7 @@ window.SB = {
         "New for 2027: Guanacaste, Costa Rica, a trip built around adventure plus beach parties.",
         "Nassau trips start in early March 2027, based at Breezes Resort & Spa Bahamas.",
         "Punta Cana resorts it names: Riu Republica, Barceló Bávaro Palace and Occidental Caribe.",
+        "Booking is open for 2027: Nassau departures run from Mar 1 through mid-March in 4-, 5- and 7-night options.",
         "Optional VIP Party Package. The 2026 Nassau schedule had Aura, Bond, Club Waterloo and a party cruise; 2027 venues are TBA."
       ],
       gap: "VIP event venues for 2027 not yet published."
@@ -46,14 +48,15 @@ window.SB = {
     {
       id: "inertia", name: "Inertia Tours", url: "https://www.inertiatours.com/", phone: "800-821-2176",
       hq: "Austin & South Padre Island, TX", status: "partial",
-      focus: ["South Padre Island", "Cancun", "Cabo San Lucas"],
+      focus: ["South Padre Island", "Cancun", "Cabo San Lucas", "Panama City Beach", "Ft. Lauderdale", "Puerto Vallarta"],
       facts: [
-        "Specializes in South Padre Island, where it is based.",
-        "Has a Spring Break 2027 page live, offering three levels of all-inclusive Cancun resorts (budget, party, upscale).",
-        "Cabo hotels it lists: Corazón Cabo and RIU Santa Fe. Cabo pricing is from 2025: $899–$1,299 per person, flights extra.",
-        "Says most Bahamas hotels are not student-friendly."
+        "Specializes in South Padre Island, where it is based. Says Steve Aoki and Shoreline Mafia are already booked at Clayton's for 2027.",
+        "Cancun 2027: all-inclusive Oasis resorts from $629–$799 per student; VIP Party Package add-on $259 (3 nights) or $299 (4 nights) with a booze cruise.",
+        "Panama City Beach 2027: Laketown Wharf condos with party card and meals, $499–$599 per student.",
+        "Ft. Lauderdale 2027: Bahia Mar or B Ocean beachfront hotels with party card and meals, $499–$749 for 4–5 nights.",
+        "Cabo: Corazón Cabo and RIU Santa Fe, $899–$1,299 per person all-inclusive, flights extra."
       ],
-      gap: "No 2027 prices or dates published yet."
+      gap: "Puerto Vallarta pricing is on request."
     },
     { id: "bahamasun", name: "BahamaSun", status: "tba", focus: ["Bahamas"], facts: ["Has run spring break trips in past seasons."], gap: "2027 offering not verified." },
     { id: "bestbreak", name: "Best Break", status: "tba", focus: [], facts: ["Has run spring break trips in past seasons."], gap: "2027 offering not verified." },
@@ -70,11 +73,12 @@ window.SB = {
       vibe: "27+ miles of beach and the biggest drive-to party in the Southeast.",
       venues: ["Harpoon Harry's", "Hammerhead Fred's", "Longboards", "Sharky's", "Coyote Ugly"],
       events2027: [
+        { name: "Inertia Tours packages: Laketown Wharf condos, party card and meals", when: "$499–$599 per student", status: "confirmed", src: "inertiaPcb" },
         { name: "Spring break concert series", when: "TBA", status: "tba" },
         { name: "Gulf Coast Jam (country festival, after the season)", when: "Jun 3–6, 2027", status: "confirmed", src: "gcj" }
       ],
-      operators: [],
-      note: "In past years the springbreak.com page ran foam parties and DJ sets at the Holiday Inn Resort. No 2027 spring break shows have been announced."
+      operators: ["inertia"],
+      note: "Beach drinking is banned in March. Club party-card passes are on sale (for example Hammerhead Fred's in week 4), but no 2027 spring break concerts have been announced."
     },
     {
       id: "miami", name: "Miami & South Beach", region: "USA", state: "Florida", status: "confirmed",
@@ -82,9 +86,10 @@ window.SB = {
       vibe: "Spring break meets Miami Music Week and Ultra.",
       venues: ["Clevelander", "National Hotel", "Sagamore", "Bayfront Park (Ultra)"],
       events2027: [
-        { name: "Miami Music Week", when: "Mar 22–28, 2027", status: "confirmed", src: "mmw" },
-        { name: "Winter Music Conference", when: "Mar 24–26, 2027", status: "confirmed", src: "wmc" },
-        { name: "Ultra Music Festival: Calvin Harris, Armin van Buuren, Dom Dolla, Martin Garrix, Marshmello, Mau P, Indira Paganotto, Boys Noize, Sofi Tukker's Animal Talk, Drumcode", when: "Mar 26–28, 2027", status: "confirmed", src: "ultra" }
+        { name: "Calle Ocho Music Festival (Little Havana)", when: "Mar 14, 2027", status: "confirmed", src: "calleocho" },
+        { name: "Miami Music Week (club and pool-party schedules TBA)", when: "Mar 22–28, 2027", status: "confirmed", src: "mmw" },
+        { name: "Winter Music Conference, 37th edition, with first official After Hours party", when: "Mar 24–26, 2027", status: "confirmed", src: "wmc2027" },
+        { name: "Ultra Music Festival Phase 1: Calvin Harris, Martin Garrix, Dom Dolla, Armin van Buuren, Steve Aoki, Afrojack (live debut), Marshmello b2b Subtronics, Boris Brejcha b2b Cirez D, Alison Wonderland b2b Tiffany Day, Liquid Stranger, Boys Noize, Sofi Tukker's Animal Talk, Drumcode and Mau P's Baddest Behaviour", when: "Mar 26–28, 2027", status: "confirmed", src: "ultraLineup" }
       ],
       operators: [],
       note: "Miami Beach eased its spring break crackdown in 2026 (no automatic curfew), but the city still says it has 'broken up' with spring break. 2027 rules are usually announced in February."
@@ -94,18 +99,25 @@ window.SB = {
       sbUrl: "https://www.springbreak.com/US_Cities/Padre_Island/Padre_Island.html",
       vibe: "Texas' spring break capital, with beach concerts and condo parties.",
       venues: ["Clayton's Beach Bar", "Louie's Backyard", "Isla Grand Beach Resort", "Tequila Frogs"],
-      events2027: [{ name: "Clayton's spring break concert lineup", when: "TBA (usually announced Dec–Jan)", status: "tba" }],
+      events2027: [
+        { name: "Clayton's concerts: Steve Aoki and Shoreline Mafia (announced by Inertia Tours)", when: "Mar 2027 · dates TBA", status: "partial", src: "inertiaSpi" },
+        { name: "Clayton's Beach Bash stage, free and BYOB, DJs noon–5 pm daily", when: "Expected Mar 9–26, 2027", status: "partial", src: "claytons" },
+        { name: "Full Clayton's concert lineup", when: "Usually announced in January", status: "tba" }
+      ],
       operators: ["inertia"],
-      note: "Inertia Tours is based on the island. Past Clayton's headliners include Ice Spice (2025)."
+      note: "Inertia Tours is based on the island. Clayton's headliners in 2026 included Cardi B, Lil Wayne and Tiësto. Some promoter schedules online still show dates from past years, so check the day of the week."
     },
     {
-      id: "ftl", name: "Ft. Lauderdale", region: "USA", state: "Florida", status: "tba",
+      id: "ftl", name: "Ft. Lauderdale", region: "USA", state: "Florida", status: "partial",
       sbUrl: "https://www.springbreak.com/US_Cities/Lauderdale/Lauderdale.html",
       vibe: "The original spring break strip, now quieter.",
       venues: ["Elbo Room", "Rock Bar", "Cooley Hammock"],
-      events2027: [{ name: "City events and rules", when: "TBA", status: "tba" }],
-      operators: [],
-      note: "The 2026 season brought more police on the beach and downtown, plus curfews for under-18s."
+      events2027: [
+        { name: "Inertia Tours packages: Bahia Mar or B Ocean hotels, party card and meals", when: "$499–$749 · 4–5 nights", status: "confirmed", src: "inertiaFtl" },
+        { name: "City events and rules", when: "Usually announced in February", status: "tba" }
+      ],
+      operators: ["inertia"],
+      note: "The 2026 season brought more police on the beach and downtown, plus curfews for under-18s. Coolers, tents and scooters were banned on the beach."
     },
     {
       id: "daytona", name: "Daytona Beach", region: "USA", state: "Florida", status: "tba",
@@ -142,7 +154,7 @@ window.SB = {
       venues: ["Coco Bongo", "Mandala", "The City", "Palazzo", "Señor Frog's", "La Boom"],
       events2027: [
         { name: "STS Travel trips (named a top 2027 destination)", when: "Mar 2027", status: "confirmed", src: "sts" },
-        { name: "Inertia Tours, 3 resort tiers", when: "2027 page live", status: "confirmed", src: "inertia" },
+        { name: "Inertia Tours all-inclusive Oasis resorts", when: "$629–$799 per student · VIP Party Package +$259–$299", status: "confirmed", src: "inertiaCancun" },
         { name: "StudentCity Party Package events", when: "TBA", status: "tba" }
       ],
       operators: ["studentcity", "sts", "inertia"],
@@ -155,12 +167,12 @@ window.SB = {
       venues: ["Medano Beach", "RIU Santa Fe", "Corazón Cabo"],
       events2027: [
         { name: "STS Travel trips (named a top 2027 destination)", when: "Mar 2027", status: "confirmed", src: "sts" },
-        { name: "Inertia Tours packages", when: "TBA pricing", status: "partial", src: "inertia" }
+        { name: "Inertia Tours: Corazón Cabo or RIU Santa Fe, all-inclusive", when: "$899–$1,299 per person, flights extra", status: "confirmed", src: "inertiaCabo" }
       ],
       operators: ["sts", "inertia", "studentcity"],
-      note: "Inertia's 2025 Cabo prices were $899–$1,299 per person, flights extra. 2027 prices are TBA."
+      note: "Corazón Cabo isn't all-inclusive, so Inertia suggests budgeting about $150 a day for food and drinks there."
     },
-    { id: "pv", name: "Puerto Vallarta", region: "Mexico", state: "Jalisco", status: "tba", sbUrl: "https://www.springbreak.com/puerto-vallarta", vibe: "Malecón nightlife on Banderas Bay.", venues: ["The Malecón"], events2027: [{ name: "Tour packages", when: "TBA", status: "tba" }], operators: [], note: "None of the major tour companies has confirmed a 2027 package here." },
+    { id: "pv", name: "Puerto Vallarta", region: "Mexico", state: "Jalisco", status: "partial", sbUrl: "https://www.springbreak.com/puerto-vallarta", vibe: "Malecón nightlife on Banderas Bay.", venues: ["The Malecón"], events2027: [{ name: "Inertia Tours resort packages with booze cruise and VIP option", when: "2027 pricing on request", status: "partial", src: "inertiaPv" }], operators: ["inertia"], note: "Inertia Tours is taking 2027 group inquiries for Puerto Vallarta." },
     { id: "acapulco", name: "Acapulco", region: "Mexico", state: "Guerrero", status: "tba", sbUrl: "https://www.springbreak.com/", vibe: "Mexico's retro spring break original.", venues: [], events2027: [{ name: "Tour packages", when: "TBA", status: "tba" }], operators: [], note: "Check the U.S. State Dept travel advisory for Guerrero before booking." },
     { id: "rivmaya", name: "Riviera Maya", region: "Mexico", state: "Quintana Roo", status: "confirmed", sbUrl: "https://www.springbreak.com/", vibe: "A calmer, resort-based option south of Cancun.", venues: ["Playa del Carmen 5th Ave"], events2027: [{ name: "STS Travel trips", when: "Spring 2027", status: "confirmed", src: "sts" }], operators: ["sts"], note: "" },
     // ---------- CARIBBEAN ----------
@@ -183,7 +195,7 @@ window.SB = {
       vibe: "Short flight from the U.S. East Coast, with beach bashes and party cruises.",
       venues: ["Breezes Resort & Spa", "Aura", "Club Waterloo", "Bond"],
       events2027: [
-        { name: "STS Travel Nassau trips (start early March)", when: "Mar 2027", status: "confirmed", src: "sts" },
+        { name: "STS Travel Nassau trips, 4–7 nights", when: "Departures Mar 1 to mid-March 2027", status: "confirmed", src: "stsNassau" },
         { name: "STS VIP Party Package events", when: "Venues TBA", status: "tba" }
       ],
       operators: ["sts", "studentcity"],
@@ -274,9 +286,20 @@ window.SB = {
     jamaica: { label: "Caribbean360: Caribbean tourism season 2026", url: "https://caribbean360.com/strong-looking-tourism-season-for-caribbean-but-few-dollars-are-retained" },
 
     ultra: { label: "Ultra Music Festival: 2027 tickets", url: "https://ultramusicfestival.com/tickets/miami/" },
-    ultraLineup: { label: "Beatportal: Ultra Miami 2027 Phase One", url: "https://www.beatportal.com/articles/1678845-ultra-miami-unveils-2027-phase-one-lineup-calvin-harris-dom-dolla-indira-paganotto-more" },
+    ultraLineup: { label: "Pollstar: Ultra 2027 initial lineup", url: "https://news.pollstar.com/2026/10/15/ultra-music-festival-unveils-initial-2027-lineup/" },
+    ultraPhase1Beatportal: { label: "Beatportal: Ultra Miami 2027 Phase One", url: "https://www.beatportal.com/articles/1678845-ultra-miami-unveils-2027-phase-one-lineup-calvin-harris-dom-dolla-indira-paganotto-more" },
     mmw: { label: "Miami & Beaches: Miami Music Week", url: "https://www.miamiandbeaches.com/events/miami-music-week-guide" },
     wmc: { label: "EDMTunes: WMC 2027 dates", url: "https://www.edmtunes.com/2026/06/winter-music-conference-announce-2027-dates/amp/" },
+    wmc2027: { label: "Magnetic Magazine: WMC 2027 first programming", url: "https://magneticmag.com/2026/11/winter-music-conference-2027-what-we-know-so-far/" },
+    calleocho: { label: "Miami & Beaches: Calle Ocho Music Festival 2027", url: "https://www.miamiandbeaches.com/event/calle-ocho-music-festival/103" },
+    inertiaSpi: { label: "Inertia Tours: South Padre Spring Break 2027", url: "https://www.inertiatours.com/inertia-tours-spring-break-2027/" },
+    claytons: { label: "Clayton's Spring Break Beach Stage 2027", url: "https://southpadrespringbreak.com/spring-break-beach-stage/" },
+    inertiaPcb: { label: "Inertia Tours: Panama City Beach", url: "https://www.inertiatours.com/panama-city-spring-break-2/" },
+    inertiaFtl: { label: "Inertia Tours: Fort Lauderdale", url: "https://www.inertiatours.com/fort-lauderdale-spring-break/" },
+    inertiaCancun: { label: "Inertia Tours: Cancun", url: "https://www.inertiatours.com/cancun/" },
+    inertiaCabo: { label: "Inertia Tours: Cabo San Lucas", url: "https://www.inertiatours.com/cabo-san-lucas-spring-break/" },
+    inertiaPv: { label: "Inertia Tours: Puerto Vallarta", url: "https://www.inertiatours.com/puerto-vallarta/" },
+    stsNassau: { label: "STS Travel: Nassau Spring Break 2027", url: "https://www.ststravel.com/spring-break/bahamas/nassau" },
     gcj: { label: "TicketNews: Gulf Coast Jam 2027 lineup", url: "https://www.ticketnews.com/2026/10/gulf-coast-jam-reveals-full-2027-lineup-led-by-luke-bryan-jason-aldean-and-zach-top" },
     sts: { label: "TravelPulse: Top destinations for Spring Break 2027 (STS)", url: "https://www.travelpulse.com/news/destinations/caribbean-dominates-top-destinations-for-spring-break-2027" },
     inertia: { label: "Inertia Tours: Spring Break 2027", url: "https://www.inertiatours.com/cancun-spring-break-resorts" },

@@ -3,7 +3,7 @@
 > A 3–5 night cruise to the Bahamas or Mexico bundles transport, room, food and entertainment, and lets you visit two or three ports in one week.
 
 URL: https://springbreak.com/topics/cruises.html
-Updated: 2026-11-11
+Updated: 2026-12-02
 
 ## Key facts
 

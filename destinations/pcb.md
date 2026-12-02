@@ -4,7 +4,7 @@
 
 URL: https://springbreak.com/destinations/pcb.html
 Location: Florida, USA
-Updated: 2026-11-11
+Updated: 2026-12-02
 2027 status: partly announced
 
 ## Key facts
@@ -23,10 +23,13 @@ Score: 63/100 (rank #9 of 21; visitation 3/5, search & social buzz 3/5, spring-b
 
 ## 2027 events and packages
 
+- Inertia Tours packages: Laketown Wharf condos, party card and meals: $499–$599 per student [confirmed for 2027] (source: https://www.inertiatours.com/panama-city-spring-break-2/)
 - Spring break concert series: TBA [TBA]
 - Gulf Coast Jam (country festival, after the season): Jun 3–6, 2027 [confirmed for 2027] (source: https://www.ticketnews.com/2026/10/gulf-coast-jam-reveals-full-2027-lineup-led-by-luke-bryan-jason-aldean-and-zach-top)
 
-Note: In past years the springbreak.com page ran foam parties and DJ sets at the Holiday Inn Resort. No 2027 spring break shows have been announced.
+Tour operators: Inertia Tours
+
+Note: Beach drinking is banned in March. Club party-card passes are on sale (for example Hammerhead Fred's in week 4), but no 2027 spring break concerts have been announced.
 
 ## Where to stay
 
@@ -67,9 +70,13 @@ Fly into ECP (Northwest Florida Beaches).
 
 The drinking age is 21 (most clubs admit 18+).
 
+### Which tour companies offer Spring Break 2027 trips to Panama City Beach?
+
+Inertia Tours offers trips to Panama City Beach. Compare out-the-door prices, party packages and refund policies before booking.
+
 ### What's happening in Panama City Beach for Spring Break 2027?
 
-Gulf Coast Jam (country festival, after the season) (Jun 3–6, 2027).
+Inertia Tours packages: Laketown Wharf condos, party card and meals ($499–$599 per student); Gulf Coast Jam (country festival, after the season) (Jun 3–6, 2027).
 
 ### When is spring break 2027?
 

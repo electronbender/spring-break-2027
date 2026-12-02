@@ -20,13 +20,17 @@ window.SB_TOPICS = {
     ]
   },
   concerts: {
-    lead: "Miami owns the last week of March: Miami Music Week runs Mar 22–28 and Ultra closes it out Mar 26–28 at Bayfront Park. Beach-town concert lineups are usually announced in December and January.",
-    facts: [["Ultra Miami", "Mar 26–28 · Bayfront Park"], ["Miami Music Week", "Mar 22–28"], ["Winter Music Conference", "Mar 24–26"]],
+    lead: "Miami owns the last week of March: Miami Music Week runs Mar 22–28 and Ultra closes it out Mar 26–28 at Bayfront Park. South Padre has its first 2027 names (Steve Aoki and Shoreline Mafia at Clayton's), and full beach-town lineups usually land in January.",
+    facts: [["Ultra Miami", "Mar 26–28 · Bayfront Park"], ["Miami Music Week", "Mar 22–28"], ["Calle Ocho Festival", "Mar 14 · Little Havana"]],
     sections: [
       { h: "Ultra Music Festival 2027", p: [
-        "The 27th edition has announced its Phase 1 lineup, led by Calvin Harris. Other names reported so far include Armin van Buuren, Dom Dolla, Martin Garrix, Marshmello, Mau P, Indira Paganotto, Boys Noize and Liquid Stranger. Sofi Tukker's Animal Talk and Adam Beyer's Drumcode are hosting stage takeovers. More phases are expected before March."] },
+        "The 27th edition's Phase 1 lineup is led by Calvin Harris, Martin Garrix, Dom Dolla, Armin van Buuren and Steve Aoki, plus Afrojack's first live set at Ultra Miami and debuts from DJ Pee .Wee (Anderson .Paak) and BUNT.",
+        "Special pairings include the world debut of Marshmello b2b Subtronics, the U.S. debut of Boris Brejcha b2b Eric Prydz presents Cirez D, and Alison Wonderland b2b Tiffany Day. Sofi Tukker curates the Live Stage with Animal Talk, and RESISTANCE hosts Drumcode and Mau P's Baddest Behaviour. Tickets are on sale; Phase 2 hasn't been announced yet."] },
+      { h: "Winter Music Conference and Miami Music Week", p: [
+        "WMC's 37th edition (Mar 24–26, Kimpton EPIC Hotel) adds a Pete Tong DJ Academy partnership, genre-focused A&R sessions and its first official After Hours party on Thursday. A free DJ mix contest opens in January; winners play the WMC pool party and Ultra's Oasis Stage.",
+        "Miami Music Week club and pool-party schedules usually appear in January and February. Calle Ocho Music Festival, Miami's biggest street party, is Sunday, Mar 14."] },
       { h: "Where else to see shows", list: [
-        "South Padre Island: Clayton's Beach Bar hosts the island's biggest spring break concerts. Past headliners include Ice Spice (2025).",
+        "South Padre Island: Clayton's Beach Bar hosts the island's biggest spring break concerts. Inertia Tours says Steve Aoki and Shoreline Mafia are booked for 2027. The free BYOB beach stage runs DJs noon–5 pm daily, expected Mar 9–26.",
         "Panama City Beach: concerts at beachfront clubs. Gulf Coast Jam (June 3–6) comes after spring break season.",
         "Cancun: Coco Bongo's nightly shows, plus day parties at Mandala Beach and other clubs, often included in party packages.",
         "Las Vegas: Dayclub and nightclub residencies at Drai's, Marquee and Wet Republic (21+)."] },
@@ -77,7 +81,7 @@ window.SB_TOPICS = {
   },
   "prices-mx": {
     lead: "Mexico and the Caribbean cost more upfront, but all-inclusive pricing makes the total predictable: one price covers room, meals and drinks.",
-    facts: [["Cabo (Inertia, 2025)", "$899–$1,299 per person, flights extra"], ["Punta Cana (7 nights)", "From $2,791 per person, Mar 21–28"], ["Top 2027 picks", "Cancun, Cabo, Punta Cana, Nassau"]],
+    facts: [["Cancun (Inertia)", "$629–$799 per student, all-inclusive"], ["Cabo (Inertia)", "$899–$1,299 per person, flights extra"], ["Punta Cana (7 nights)", "From $2,791 per person, Mar 21–28"], ["Top 2027 picks", "Cancun, Cabo, Punta Cana, Nassau"]],
     sections: [
       { h: "What the package price covers", list: [
         "All-inclusive resort stay, meals and drinks.",
@@ -85,7 +89,8 @@ window.SB_TOPICS = {
         "Taxes and fees vary by operator. Ask for the out-the-door price.",
         "Party packages are usually a separate add-on."] },
       { h: "Known 2027 data points", list: [
-        "Inertia Tours' Cabo trips ran $899–$1,299 per person all-inclusive without flights in 2025. 2027 prices are TBA.",
+        "Inertia Tours lists Cancun all-inclusive Oasis resorts at $629–$799 per student, plus a $259–$299 VIP Party Package with a booze cruise.",
+        "Inertia Tours lists Cabo at $899–$1,299 per person all-inclusive, flights extra.",
         "Fox World Travel lists a 7-night all-inclusive Punta Cana trip for Mar 21–28, 2027 starting at $2,791 per person.",
         "STS Travel names Cancun, Cabo, Punta Cana and Nassau its top destinations for 2027."] },
       { h: "Hidden costs to budget for", list: [
@@ -261,12 +266,14 @@ window.SB_TOPICS = {
     sections: [
       { h: "Recent headlines", list: [
         "Sept 2026: STS Travel names Cancun, Cabo, Punta Cana and Nassau its top Spring Break 2027 destinations and adds Guanacaste, Costa Rica.",
-        "Oct 2026: Ultra Miami announces its Phase 1 lineup for Mar 26–28, 2027, headlined by Calvin Harris.",
+        "Nov 2026: Winter Music Conference announces its first 2027 programming, including a Pete Tong DJ Academy partnership and its first official After Hours party.",
+        "Nov 2026: Inertia Tours posts 2027 prices for Cancun, Panama City Beach and Fort Lauderdale, and says Steve Aoki and Shoreline Mafia will play Clayton's on South Padre Island.",
+        "Oct 2026: Ultra Miami announces its Phase 1 lineup for Mar 26–28, 2027: Calvin Harris, Martin Garrix, Dom Dolla, Armin van Buuren, Steve Aoki and an Afrojack live debut.",
         "Spring 2026: the Bahamas (about 1.42 million arrivals) and the Dominican Republic (1.31 million visitors) set March records.",
         "Spring 2026: Miami Beach reports a calmer spring break, with arrests in the South Beach district down about 24%.",
         "Spring 2026: Daytona Beach makes 75 beachside arrests in one weekend, and its police chief says the city should stop marketing to spring breakers."] },
       { h: "What to watch this winter", list: [
-        "December–January: concert lineups for South Padre Island and Panama City Beach.",
+        "January: full concert lineups for South Padre Island and Panama City Beach, and Ultra's Phase 2.",
         "February: Florida cities announce spring break rules and curfews.",
         "Ongoing: more Ultra lineup phases and Miami Music Week party schedules."] }
     ]

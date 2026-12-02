@@ -113,12 +113,13 @@ const faqLd = (faq) => ({ "@type": "FAQPage", mainEntity: faq.map(([q, a]) => ({
 const homeFaq = [
   ["When is spring break 2027?", "Most U.S. college spring breaks in 2027 fall between March 6 and March 28. Easter is March 28, 2027, so the season is early and compressed. Texas schools usually share one mid-March week."],
   ["What are the most popular spring break destinations?", `Based on our Spring Break 2026 popularity rating, the top destinations are ${ranked.slice(0, 5).map((d) => `${d.name} (${score(d.id)}/100)`).join(", ")}.`],
-  ["When is Ultra Music Festival 2027?", "Ultra Music Festival Miami runs March 26–28, 2027 at Bayfront Park, closing out Miami Music Week (March 22–28). Calvin Harris leads the Phase 1 lineup."],
-  ["Which tour companies offer Spring Break 2027 trips?", "STS Travel (Cancun, Cabo, Punta Cana, Nassau, Montego Bay, Riviera Maya, Las Vegas and new Guanacaste, Costa Rica), StudentCity (Cancun, Punta Cana, Cabo, Nassau) and Inertia Tours (South Padre Island, Cancun, Cabo)."],
+  ["When is Ultra Music Festival 2027?", "Ultra Music Festival Miami runs March 26–28, 2027 at Bayfront Park, closing out Miami Music Week (March 22–28). Phase 1 is led by Calvin Harris, Martin Garrix, Dom Dolla, Armin van Buuren and Steve Aoki."],
+  ["Which tour companies offer Spring Break 2027 trips?", "STS Travel (Cancun, Cabo, Punta Cana, Nassau, Montego Bay, Riviera Maya, Las Vegas and new Guanacaste, Costa Rica), StudentCity (Cancun, Punta Cana, Cabo, Nassau) and Inertia Tours (South Padre Island, Cancun, Cabo, Panama City Beach, Fort Lauderdale and Puerto Vallarta, with 2027 prices from $499 per student)."],
   ["What's new for Spring Break 2027?", "STS Travel added Guanacaste, Costa Rica as an adventure-focused destination, and named Cancun, Cabo, Punta Cana and Nassau its top 2027 picks."]
 ];
 const homeFaqHtml = homeFaq.map(([q, a]) => `<details open><summary><h3>${esc(q)}</h3></summary><p>${esc(a)}</p></details>`).join("");
 const EVENT_PLACES = {
+  "Calle Ocho Music Festival": { name: "Calle Ocho, Little Havana", addressLocality: "Miami", addressRegion: "FL" },
   "Miami Music Week": { name: "Miami and Miami Beach", addressLocality: "Miami", addressRegion: "FL" },
   "Winter Music Conference": { name: "Kimpton EPIC Hotel", addressLocality: "Miami", addressRegion: "FL" },
   "Ultra Music Festival (27th edition)": { name: "Bayfront Park", addressLocality: "Miami", addressRegion: "FL" }

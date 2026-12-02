@@ -4,7 +4,7 @@
 
 URL: https://springbreak.com/destinations/cancun.html
 Location: Quintana Roo, Mexico
-Updated: 2026-11-11
+Updated: 2026-12-02
 2027 status: confirmed for 2027
 
 ## Key facts
@@ -24,7 +24,7 @@ Score: 97/100 (rank #1 of 21; visitation 4.5/5, search & social buzz 5/5, spring
 ## 2027 events and packages
 
 - STS Travel trips (named a top 2027 destination): Mar 2027 [confirmed for 2027] (source: https://www.travelpulse.com/news/destinations/caribbean-dominates-top-destinations-for-spring-break-2027)
-- Inertia Tours, 3 resort tiers: 2027 page live [confirmed for 2027] (source: https://www.inertiatours.com/cancun-spring-break-resorts)
+- Inertia Tours all-inclusive Oasis resorts: $629–$799 per student · VIP Party Package +$259–$299 [confirmed for 2027] (source: https://www.inertiatours.com/cancun/)
 - StudentCity Party Package events: TBA [TBA]
 
 Tour operators: StudentCity, STS Travel, Inertia Tours
@@ -78,7 +78,7 @@ StudentCity, STS Travel, Inertia Tours offer trips to Cancun. Compare out-the-do
 
 ### What's happening in Cancun for Spring Break 2027?
 
-STS Travel trips (named a top 2027 destination) (Mar 2027); Inertia Tours, 3 resort tiers (2027 page live).
+STS Travel trips (named a top 2027 destination) (Mar 2027); Inertia Tours all-inclusive Oasis resorts ($629–$799 per student · VIP Party Package +$259–$299).
 
 ### When is spring break 2027?
 

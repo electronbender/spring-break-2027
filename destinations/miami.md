@@ -4,7 +4,7 @@
 
 URL: https://springbreak.com/destinations/miami.html
 Location: Florida, USA
-Updated: 2026-11-11
+Updated: 2026-12-02
 2027 status: confirmed for 2027
 
 ## Key facts
@@ -23,9 +23,10 @@ Score: 73/100 (rank #6 of 21; visitation 4.5/5, search & social buzz 4/5, spring
 
 ## 2027 events and packages
 
-- Miami Music Week: Mar 22–28, 2027 [confirmed for 2027] (source: https://www.miamiandbeaches.com/events/miami-music-week-guide)
-- Winter Music Conference: Mar 24–26, 2027 [confirmed for 2027] (source: https://www.edmtunes.com/2026/06/winter-music-conference-announce-2027-dates/amp/)
-- Ultra Music Festival: Calvin Harris, Armin van Buuren, Dom Dolla, Martin Garrix, Marshmello, Mau P, Indira Paganotto, Boys Noize, Sofi Tukker's Animal Talk, Drumcode: Mar 26–28, 2027 [confirmed for 2027] (source: https://ultramusicfestival.com/tickets/miami/)
+- Calle Ocho Music Festival (Little Havana): Mar 14, 2027 [confirmed for 2027] (source: https://www.miamiandbeaches.com/event/calle-ocho-music-festival/103)
+- Miami Music Week (club and pool-party schedules TBA): Mar 22–28, 2027 [confirmed for 2027] (source: https://www.miamiandbeaches.com/events/miami-music-week-guide)
+- Winter Music Conference, 37th edition, with first official After Hours party: Mar 24–26, 2027 [confirmed for 2027] (source: https://magneticmag.com/2026/11/winter-music-conference-2027-what-we-know-so-far/)
+- Ultra Music Festival Phase 1: Calvin Harris, Martin Garrix, Dom Dolla, Armin van Buuren, Steve Aoki, Afrojack (live debut), Marshmello b2b Subtronics, Boris Brejcha b2b Cirez D, Alison Wonderland b2b Tiffany Day, Liquid Stranger, Boys Noize, Sofi Tukker's Animal Talk, Drumcode and Mau P's Baddest Behaviour: Mar 26–28, 2027 [confirmed for 2027] (source: https://news.pollstar.com/2026/10/15/ultra-music-festival-unveils-initial-2027-lineup/)
 
 Note: Miami Beach eased its spring break crackdown in 2026 (no automatic curfew), but the city still says it has 'broken up' with spring break. 2027 rules are usually announced in February.
 
@@ -38,7 +39,8 @@ Note: Miami Beach eased its spring break crackdown in 2026 (no automatic curfew)
 ## Music and nightlife
 
 - Miami Music Week (Mar 22–28) fills clubs and hotel pool decks with DJ showcases.
-- Ultra Music Festival (Mar 26–28, Bayfront Park) closes out the week. Calvin Harris headlines the 2027 Phase 1 lineup.
+- Ultra Music Festival (Mar 26–28, Bayfront Park) closes out the week. Phase 1 includes Calvin Harris, Martin Garrix, Dom Dolla, Steve Aoki and an Afrojack live debut.
+- Calle Ocho Music Festival takes over Little Havana on Sunday, Mar 14.
 - Ocean Drive and Washington Avenue are the classic South Beach strips. Most clubs are 21+.
 
 ## Days on the beach
@@ -65,7 +67,7 @@ Fly into MIA or FLL.
 
 ### What's happening in Miami & South Beach for Spring Break 2027?
 
-Miami Music Week (Mar 22–28, 2027); Winter Music Conference (Mar 24–26, 2027); Ultra Music Festival: Calvin Harris, Armin van Buuren, Dom Dolla, Martin Garrix, Marshmello, Mau P, Indira Paganotto, Boys Noize, Sofi Tukker's Animal Talk, Drumcode (Mar 26–28, 2027).
+Calle Ocho Music Festival (Little Havana) (Mar 14, 2027); Miami Music Week (club and pool-party schedules TBA) (Mar 22–28, 2027); Winter Music Conference, 37th edition, with first official After Hours party (Mar 24–26, 2027); Ultra Music Festival Phase 1: Calvin Harris, Martin Garrix, Dom Dolla, Armin van Buuren, Steve Aoki, Afrojack (live debut), Marshmello b2b Subtronics, Boris Brejcha b2b Cirez D, Alison Wonderland b2b Tiffany Day, Liquid Stranger, Boys Noize, Sofi Tukker's Animal Talk, Drumcode and Mau P's Baddest Behaviour (Mar 26–28, 2027).
 
 ### When is spring break 2027?
 

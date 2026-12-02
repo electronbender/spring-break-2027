@@ -4,7 +4,7 @@
 
 URL: https://springbreak.com/destinations/cabo.html
 Location: Baja California Sur, Mexico
-Updated: 2026-11-11
+Updated: 2026-12-02
 2027 status: confirmed for 2027
 
 ## Key facts
@@ -23,11 +23,11 @@ Score: 80/100 (rank #5 of 21; visitation 4.5/5, search & social buzz 3.5/5, spri
 ## 2027 events and packages
 
 - STS Travel trips (named a top 2027 destination): Mar 2027 [confirmed for 2027] (source: https://www.travelpulse.com/news/destinations/caribbean-dominates-top-destinations-for-spring-break-2027)
-- Inertia Tours packages: TBA pricing [partly announced] (source: https://www.inertiatours.com/cancun-spring-break-resorts)
+- Inertia Tours: Corazón Cabo or RIU Santa Fe, all-inclusive: $899–$1,299 per person, flights extra [confirmed for 2027] (source: https://www.inertiatours.com/cabo-san-lucas-spring-break/)
 
 Tour operators: STS Travel, Inertia Tours, StudentCity
 
-Note: Inertia's 2025 Cabo prices were $899–$1,299 per person, flights extra. 2027 prices are TBA.
+Note: Corazón Cabo isn't all-inclusive, so Inertia suggests budgeting about $150 a day for food and drinks there.
 
 ## Nightlife
 
@@ -72,7 +72,7 @@ STS Travel, Inertia Tours, StudentCity offer trips to Cabo San Lucas. Compare ou
 
 ### What's happening in Cabo San Lucas for Spring Break 2027?
 
-STS Travel trips (named a top 2027 destination) (Mar 2027); Inertia Tours packages (TBA pricing).
+STS Travel trips (named a top 2027 destination) (Mar 2027); Inertia Tours: Corazón Cabo or RIU Santa Fe, all-inclusive ($899–$1,299 per person, flights extra).
 
 ### When is spring break 2027?
 

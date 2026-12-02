@@ -3,7 +3,7 @@
 > Find your school, lock in your dates, then book the trip before your week sells out. 777 U.S. colleges plus 19 universities in the UK, Europe and Australia.
 
 URL: https://springbreak.com/when-is-my-spring-break.html
-Updated: 2026-11-11
+Updated: 2026-12-02
 
 Dates are the days with no classes. U.S. rows merge Go Blue Tours (class-free dates, verified July 2026) and STS Travel (Saturday-to-Saturday travel weeks); where they disagreed, the school's official 2026–27 calendar was checked (30 schools, marked in the Note column). Always confirm with your school's official academic calendar.
 

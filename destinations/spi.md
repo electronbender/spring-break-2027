@@ -4,7 +4,7 @@
 
 URL: https://springbreak.com/destinations/spi.html
 Location: Texas, USA
-Updated: 2026-11-11
+Updated: 2026-12-02
 2027 status: partly announced
 
 ## Key facts
@@ -23,11 +23,13 @@ Score: 80/100 (rank #4 of 21; visitation 3.5/5, search & social buzz 4/5, spring
 
 ## 2027 events and packages
 
-- Clayton's spring break concert lineup: TBA (usually announced Dec–Jan) [TBA]
+- Clayton's concerts: Steve Aoki and Shoreline Mafia (announced by Inertia Tours): Mar 2027 · dates TBA [partly announced] (source: https://www.inertiatours.com/inertia-tours-spring-break-2027/)
+- Clayton's Beach Bash stage, free and BYOB, DJs noon–5 pm daily: Expected Mar 9–26, 2027 [partly announced] (source: https://southpadrespringbreak.com/spring-break-beach-stage/)
+- Full Clayton's concert lineup: Usually announced in January [TBA]
 
 Tour operators: Inertia Tours
 
-Note: Inertia Tours is based on the island. Past Clayton's headliners include Ice Spice (2025).
+Note: Inertia Tours is based on the island. Clayton's headliners in 2026 included Cardi B, Lil Wayne and Tiësto. Some promoter schedules online still show dates from past years, so check the day of the week.
 
 ## Where to stay
 
@@ -75,7 +77,7 @@ Inertia Tours offers trips to South Padre Island. Compare out-the-door prices, p
 
 ### What's happening in South Padre Island for Spring Break 2027?
 
-No 2027 spring break events have been announced for South Padre Island yet. Lineups are usually announced in December and January.
+Clayton's concerts: Steve Aoki and Shoreline Mafia (announced by Inertia Tours) (Mar 2027 · dates TBA); Clayton's Beach Bash stage, free and BYOB, DJs noon–5 pm daily (Expected Mar 9–26, 2027).
 
 ### When is spring break 2027?
 

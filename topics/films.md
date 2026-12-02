@@ -3,7 +3,7 @@
 > Spring break became a pop-culture event thanks to Hollywood, starting with a 1960 film set on Fort Lauderdale's beach.
 
 URL: https://springbreak.com/topics/films.html
-Updated: 2026-11-11
+Updated: 2026-12-02
 
 ## Key facts
 

@@ -4,8 +4,8 @@
 
 URL: https://springbreak.com/destinations/pv.html
 Location: Jalisco, Mexico
-Updated: 2026-11-11
-2027 status: TBA
+Updated: 2026-12-02
+2027 status: partly announced
 
 ## Key facts
 
@@ -22,9 +22,11 @@ Score: 63/100 (rank #11 of 21; visitation 4/5, search & social buzz 3/5, spring-
 
 ## 2027 events and packages
 
-- Tour packages: TBA [TBA]
+- Inertia Tours resort packages with booze cruise and VIP option: 2027 pricing on request [partly announced] (source: https://www.inertiatours.com/puerto-vallarta/)
 
-Note: None of the major tour companies has confirmed a 2027 package here.
+Tour operators: Inertia Tours
+
+Note: Inertia Tours is taking 2027 group inquiries for Puerto Vallarta.
 
 ## Where to stay
 
@@ -65,9 +67,13 @@ Fly into PVR.
 
 The drinking age is 18.
 
+### Which tour companies offer Spring Break 2027 trips to Puerto Vallarta?
+
+Inertia Tours offers trips to Puerto Vallarta. Compare out-the-door prices, party packages and refund policies before booking.
+
 ### What's happening in Puerto Vallarta for Spring Break 2027?
 
-No 2027 spring break events have been announced for Puerto Vallarta yet. Lineups are usually announced in December and January.
+Inertia Tours resort packages with booze cruise and VIP option (2027 pricing on request).
 
 ### When is spring break 2027?
 

@@ -3,7 +3,7 @@
 > If you're flying to Mexico or the Caribbean in March 2027, you need a passport book. Apply early: spring is peak season for passport applications.
 
 URL: https://springbreak.com/topics/passports.html
-Updated: 2026-11-11
+Updated: 2026-12-02
 
 ## Key facts
 
