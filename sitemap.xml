@@ -179,6 +179,12 @@
     <image:image><image:loc>https://springbreak.com/assets/img/topics/packages-3.jpg</image:loc></image:image>
   </url>
   <url>
+    <loc>https://springbreak.com/topics/party-cards.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <image:image><image:loc>https://springbreak.com/assets/img/topics/partycards-1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://springbreak.com/assets/img/topics/partycards-2.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://springbreak.com/topics/prices-us.html</loc>
     <lastmod>2026-12-02</lastmod>
     <image:image><image:loc>https://springbreak.com/assets/img/topics/prices-us-1.jpg</image:loc></image:image>

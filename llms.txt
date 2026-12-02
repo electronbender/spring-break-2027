@@ -38,6 +38,7 @@ Each page has a Markdown version at the same path with a .md extension. The full
 - [Spring Break 2027 Dates](https://springbreak.com/topics/dates.md): Break dates by college, plus the peak weeks for Mar 2027.
 - [Concerts & Festivals](https://springbreak.com/topics/concerts.md): Ultra, Miami Music Week, beach concerts and pool-party lineups.
 - [Spring Break 101: Packages](https://springbreak.com/topics/packages.md): All-inclusive vs. value-added vs. party packages.
+- [Party Cards & Passes](https://springbreak.com/topics/party-cards.md): Maniac, PCB Club Card and VIP party packages compared.
 - [U.S. Price Guide](https://springbreak.com/topics/prices-us.md): What a week costs in PCB, SPI, Miami and Vegas.
 - [Mexico & Caribbean Price Guide](https://springbreak.com/topics/prices-mx.md): Package prices with and without flights.
 - [Passports & Travel Docs](https://springbreak.com/topics/passports.md): Processing times and deadlines to travel in March 2027.

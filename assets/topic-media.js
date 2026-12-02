@@ -744,5 +744,30 @@ window.SB_MEDIA = {
     "length": "2:39"
    }
   ]
+ },
+ "party-cards": {
+  "images": [
+   {
+    "src": "assets/img/topics/partycards-1.jpg",
+    "alt": "Spring breakers crowd the sand outside beachfront hotels in Panama City Beach, Florida",
+    "credit": "Eupator",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:PanamaCityBeachSpringBreak06.JPG",
+    "h": 768,
+    "w": 1024
+   },
+   {
+    "src": "assets/img/topics/partycards-2.jpg",
+    "alt": "Coco Bongo nightclub in Cancun's Hotel Zone, one of the clubs in Cancun spring break party packages",
+    "credit": "Oleg Yunakov",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Coco_Bongo.jpg",
+    "h": 900,
+    "w": 1200
+   }
+  ],
+  "videos": []
  }
 };
