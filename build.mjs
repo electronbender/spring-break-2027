@@ -216,7 +216,7 @@ const SCHOOL = (() => {
 })();
 // ---------- 7. Markdown copies + llms.txt / llms-full.txt ----------
 const mdList = (arr) => arr.map((x) => `- ${x}`).join("\n");
-const mdSections = (secs) => secs.map((s) => `## ${s.h}\n\n${(s.p || []).join("\n\n")}${s.p && s.list ? "\n\n" : ""}${s.list ? mdList(s.list) : ""}`).join("\n\n");
+const mdSections = (secs) => secs.map((s) => `## ${s.h}\n\n${(s.p || []).join("\n\n")}${s.p && s.list ? "\n\n" : ""}${s.list ? mdList(s.list) : ""}${s.links ? (s.p || s.list ? "\n\n" : "") + mdList(s.links.map(([l, u, n]) => `[${l}](${u})${n ? `: ${n}` : ""}`)) : ""}`).join("\n\n");
 const company = (id) => (D.companies.find((c) => c.id === id) || {}).name || id;
 const STATUS = { confirmed: "confirmed for 2027", partial: "partly announced", tba: "TBA" };
 

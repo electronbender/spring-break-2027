@@ -327,3 +327,10 @@ a { color: var(--sea); }
 .sched .ok, .section-head .ok { color: var(--ok); }
 .sched .ok-src { color: var(--ok); font-weight: 600; text-decoration: none; }
 .sched .ok-src:hover { text-decoration: underline; }
+
+/* Outbound vendor links in guides */
+.vendor-links { list-style: none; padding: 0; display: grid; gap: 10px; }
+.vendor-links li { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; }
+.vendor-links a { font-weight: 600; text-decoration: none; }
+.vendor-links a:hover { text-decoration: underline; }
+.vendor-links span { display: block; color: var(--ink-2); font-size: 14px; margin-top: 2px; }

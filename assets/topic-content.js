@@ -59,6 +59,16 @@ window.SB_TOPICS = {
         "STS Travel, Nassau: $329 for 4 nights, with open-bar parties at Señor Frog's, Aura, Señor Frog's Beach Club and Carnivale plus a party cruise. Some events are capped at the first 700 people.",
         "Inertia Tours VIP Party Package, Cancun: $259 for 3 nights or $299 for 4, with one club a night and a booze cruise.",
         "Single-club passes: Cancun resellers sell Coco Bongo open-bar tickets from about $130 and Mandala unlimited-drink passes from about $110. Buy from the venue or a reputable seller, not street promoters, whose \"VIP packages\" are sometimes fake."] },
+      { h: "Where to buy", p: ["Links open each seller's own website. Prices were checked on December 2, 2026 and can change before March."], links: [
+        ["Maniac VIP Card", "https://maniacvipcard.com/", "Panama City Beach, Fort Lauderdale and South Padre Island · from $60 a week"],
+        ["PCB Club Card", "https://pcbclubcard.com/", "Panama City Beach · $80, $100 or $200 a week"],
+        ["StudentEscape", "https://studentescape.com/", "5-night trips with a Maniac card: PCB from $339, Fort Lauderdale $419, South Padre $329"],
+        ["South Padre Spring Break", "https://southpadrespringbreak.com/", "South Padre party wristband about $65; hotel or condo packages from $299"],
+        ["Inertia Tours", "https://www.inertiatours.com/", "Cancun VIP Party Package $259–$299; PCB and Fort Lauderdale trips include a Maniac card"],
+        ["STS Travel VIP Party Packages", "https://www.ststravel.com/spring-break-party-packages", "Cancun, Punta Cana, Cabo and Nassau · Nassau $329 for 4 nights"],
+        ["LA Epic Club Crawls: Spring Break Las Vegas", "https://laepicclubcrawls.com/las-vegas/holidays/spring-break-las-vegas/", "Guided club crawls in March and April 2027 · $59–$99+ a person, 21+"],
+        ["StudentCity", "https://www.studentcity.com/", "2027 party card details not posted yet"]
+      ] },
       { h: "Before you buy", list: [
         "Check which clubs and nights your week covers. Schedules change week to week, and some nights are capped.",
         "Read the fine print on free drinks: usually set hours only, beer and well or pre-mixed liquor, and only for 21+.",

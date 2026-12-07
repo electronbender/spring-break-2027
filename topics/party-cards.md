@@ -33,6 +33,19 @@ Without a card, South Padre clubs charge about $10 to $35 a night at the door, a
 - Inertia Tours VIP Party Package, Cancun: $259 for 3 nights or $299 for 4, with one club a night and a booze cruise.
 - Single-club passes: Cancun resellers sell Coco Bongo open-bar tickets from about $130 and Mandala unlimited-drink passes from about $110. Buy from the venue or a reputable seller, not street promoters, whose "VIP packages" are sometimes fake.
 
+## Where to buy
+
+Links open each seller's own website. Prices were checked on December 2, 2026 and can change before March.
+
+- [Maniac VIP Card](https://maniacvipcard.com/): Panama City Beach, Fort Lauderdale and South Padre Island · from $60 a week
+- [PCB Club Card](https://pcbclubcard.com/): Panama City Beach · $80, $100 or $200 a week
+- [StudentEscape](https://studentescape.com/): 5-night trips with a Maniac card: PCB from $339, Fort Lauderdale $419, South Padre $329
+- [South Padre Spring Break](https://southpadrespringbreak.com/): South Padre party wristband about $65; hotel or condo packages from $299
+- [Inertia Tours](https://www.inertiatours.com/): Cancun VIP Party Package $259–$299; PCB and Fort Lauderdale trips include a Maniac card
+- [STS Travel VIP Party Packages](https://www.ststravel.com/spring-break-party-packages): Cancun, Punta Cana, Cabo and Nassau · Nassau $329 for 4 nights
+- [LA Epic Club Crawls: Spring Break Las Vegas](https://laepicclubcrawls.com/las-vegas/holidays/spring-break-las-vegas/): Guided club crawls in March and April 2027 · $59–$99+ a person, 21+
+- [StudentCity](https://www.studentcity.com/): 2027 party card details not posted yet
+
 ## Before you buy
 
 - Check which clubs and nights your week covers. Schedules change week to week, and some nights are capped.

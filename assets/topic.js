@@ -27,6 +27,7 @@
       <h2>${esc(s.h)}</h2>
       ${(s.p || []).map((p) => `<p>${esc(p)}</p>`).join("")}
       ${s.list ? `<ul>${s.list.map((li) => `<li>${esc(li)}</li>`).join("")}</ul>` : ""}
+      ${s.links ? `<ul class="vendor-links">${s.links.map(([label, url, note]) => `<li><a href="${esc(url)}" target="_blank" rel="noopener">${esc(label)} ↗</a>${note ? ` <span>${esc(note)}</span>` : ""}</li>`).join("")}</ul>` : ""}
     </section>`;
 
   const videoHtml = (v) => `
